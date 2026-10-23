@@ -2,10 +2,10 @@
 title: "Esteban Degetau"
 format:
   html:
-    page-layout: full
+    # # page-layout: full
     title-block-banner: false
 about:
-    template: trestles
+    template: solana
     # image-width: 20em
     links:
         - icon: envelope
@@ -36,31 +36,29 @@ about:
 
 image: "images/eds-2024.jpg"
 comments: false
-listing:
-  id: blog
-  contents: blog/*/*.qmd
-  sort: "date desc"
-  type: default
-  fields: [image, date, title]
-  categories: false
-  feed:
-    items: 2
+# listing:
+#   id: blog
+#   contents: blog/*/*.qmd
+#   sort: "date desc"
+#   type: default
+#   fields: [image, date, title]
+#   categories: false
+#   feed:
+#     items: 2
 # license: false
 ---
 
 :::{#hero-heading}
-
-# About me
 
 I am a first-year Economics PhD student at the joint program of [Barcelona School of Economics](https://bse.eu/) and [Universitat Pompeu Fabra](https://www.upf.edu/).
 
 Previously, I worked at the Mexican Social Security Institute (IMSS), where I developed a keen interest in labor market transitions and social protection policy. My research has drawn on labor economics and applied econometrics to shed light into public policy. 
 
 :::
-
+<!-- 
 ## My blog
 
 ::: {#blog}
 
-:::
+::: -->
 

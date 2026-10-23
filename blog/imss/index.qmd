@@ -1,0 +1,147 @@
+---
+title: "Lo bueno, lo malo y lo feo de trabajar en el gobierno"
+subtitle: "Dos años y medio en el IMSS, contados sin adornos, para quien está decidiendo qué hacer al salir de la licenciatura"
+author: "Esteban Degetau"
+date: 2026-08-05
+categories: [servicio público, IMSS, carrera profesional, México]
+lang: es
+draft: true
+---
+
+En el marco de la amenaza de Trump de imponer aranceles a México y a Canadá en marzo de 2025, Claudia Sheinbaum convocó un mitin político el domingo 9 de marzo de para "anunciar represalias contra Estados Unidos" [@france_24_espanol_mexico_2025]. En el transcurso de esa semana, en mi oficina nos pidieron ir a *apoyar* a la Dra. Sheinbaum en su mitin político.
+
+Quizás, solo quizás, en otra época, el flagrante delito electoral que implica usar recursos públicos —incluido el tiempo de los servidores públicos— con fines proselitistas hubiera bastado para evitar que esto sucediera. Fue algo entre una invitación y una orden. Nada quedó por escrito, porque saben que sigue siendo un delito electoral, aunque las fiscalías no lo persigan y aunque las cortes están controladas por ellos. Es mi palabra contra la suya. Ya sufrí las consecuencias de rechazar la invitación, y estoy listo para sufrir las consecuencias por contarlo públicamente.
+
+Cuando Trump reculó la amenaza, cambió el propósito del mitin [@zuniga_cambio_2025; @camhaji_trump_2025] y también retractaron la invitación de acompañar a la doctora (al menos en mi oficina, aunque supe de otras en las que la invitación se mantuvo). Pero el daño quedó hecho.
+
+Voy a volver a este evento. Pero primero tengo que explicar por qué, a pesar de ello, este texto es una invitación para trabajar en el servicio público.
+
+## De dónde escribo
+
+Trabajé en el Instituto Mexicano del Seguro Social de marzo de 2023 a septiembre de 2025, como subjefe de división en la Dirección de Incorporación y Recaudación. Mi trabajo era proyectar cuántos trabajadores se afiliarían y cuánto se recaudaría, hasta el nivel de subdelegación, y traducir eso en metas mensuales. En paralelo hice una maestría.
+
+Este texto es para quien está por terminar la licenciatura y está decidiendo entre una consultora, un banco, un posgrado y el gobierno. Sobre el gobierno probablemente solo has escuchado dos caricaturas: la de la vocación heroica y la del nido de burócratas inútiles. Ninguna de las dos te prepara para lo que te vas a encontrar.
+
+Quiero contarte lo bueno, lo malo y lo feo. En ese orden, porque en ese orden lo viví.
+
+## Por qué esto importa
+
+El 98% del tiempo, la gente a la que sirves aparece únicamente como cifras. Trabajas con agregados, con proyecciones, con tabuladores. Es fácil olvidar que del otro lado hay personas --cuyo goce de sus derechos depende de que hagas bien tu trabajo.
+
+Tuve la fortuna de ir a una Feria de las Afores y ver el otro lado. Ahí ves cómo la gente interactúa realmente con el Estado, y ves su frustración —completamente comprensible— cuando un error administrativo que no cometieron les impide reclamar un beneficio que por ley les corresponde. Un dato mal capturado hace años. Un requisito que nadie les explicó. Un sistema viejo que no conversa con otro nuevo.
+
+Esa mañana entendí una cosa que no olvido: hacer bien las cosas en el servicio público es de lo más importante que hay, porque la vida es frágil y cualquier error de dedo o de diseño en una oficina puede costar muchísimo. Un sistema administrativo bien hecho es lo que evita que las personas se caigan por las grietas.
+
+Todo lo demás que escribo se mide contra eso.
+
+## Lo bueno
+
+### Puedes fabricarte tu propia autonomía
+
+Llegué sabiendo programar en R. Esto fue antes de que las IAs supieran programar bien, y esa habilidad todavía era escasa.
+
+Mis compañeros trabajaban en Excel y PowerPoint. La mayor parte de su tiempo se iba en copiar, pegar y actualizar los mismos entregables cada mes. Yo decidí desde el principio que mi trabajo era automatizar —y mejorar, cuando se pudiera— los flujos de datos. Programaba una vez y después solo corría el código para actualizar.
+
+Eso no solo mejoró la reproducibilidad y la transparencia de lo que entregábamos. Me compró algo mucho más valioso: tiempo. Tiempo para meterme en los problemas que de verdad le importaban al Instituto.
+
+Aquí hay una asimetría que deberías conocer: en el gobierno, la distancia entre lo que se necesita saber hacer y lo que efectivamente se sabe hacer es enorme. Si llegas con herramientas técnicas serias, no te van a dar autonomía —nadie te la va a regalar—, pero puedes construírtela tú. Es de las pocas cosas ahí que dependen enteramente de ti.
+
+### Las preguntas son reales y casi nadie las está respondiendo
+
+En el IMSS tuve acceso a registros administrativos de millones de trabajadores y cientos de millones de contratos laborales. Con eso hice investigación causal propia sobre el [Retiro Parcial por Desempleo](/blog/rpd/index.qmd): un mecanismo que en los hechos opera como un seguro de desempleo improvisado y que, según encontré, prolonga el desempleo y amplifica desigualdades.
+
+Ninguna consultora te va a dar ese acceso. Ninguna clase te va a dar esas preguntas. Están ahí, sin responder, y son importantes.
+
+La parte divertida —y no exagero cuando digo divertida— fue hacer la maestría al mismo tiempo. Podía ver con una claridad enorme cuáles preguntas del Instituto se podían responder con las metodologías que estaba aprendiendo el mismo mes. Mi rendimiento académico fue el mejor de mi vida, y se lo atribuyo a eso: estaba viendo para qué servía.
+
+### El sueldo es mejor de lo que crees
+
+Este es el mito que más daño hace. Mi sueldo era muy bueno para mi nivel de experiencia y de responsabilidad. Me alcanzó para pagar mi maestría y para vivir solo.
+
+Yo sabía que necesitaba crecer para alcanzar mis objetivos financieros. Pero muchos de mis compañeros estaban genuinamente satisfechos con su nivel de responsabilidad y su sueldo, y no tenían por qué no estarlo.
+
+### Los aliados
+
+No habría durado ahí sin ellos, y esto es lo que más me costaría transmitirte si tuviera que quedarme con una sola cosa.
+
+Las personas que trabajaban en Excel me enseñaron los procesos, las dinámicas, los entregables: cómo se hacía y cómo se vivía el trabajo que hacíamos. Yo era, en papel, uno de los perfiles con mejor preparación técnica del área. En papel. Ellos entendían la institución de una manera que a mí me habría tomado años, y nunca me monté en el papel.
+
+Cultiva esas relaciones. Son el activo más importante que vas a tener.
+
+## Lo malo
+
+Aquí va la parte que la gente espera: sí, la burocracia es lenta, las herramientas son viejas y el reconocimiento es escaso. Todo eso es cierto.
+
+Quiero decir dos cosas al respecto, y que no se confundan entre sí.
+
+La primera es que se puede trabajar alrededor de esto, y a veces incluso usarlo a tu favor. La lentitud la aproveché: mientras las cosas esperaban firmas y acuerdos, yo avanzaba mi investigación. La mala calidad de las herramientas la sublimé con software libre —R y Quarto hicieron por mí lo que ningún sistema institucional iba a hacer—. La falta de reconocimiento, que fue lo que más me pesó de los tres, la redirigí hacia la maestría y hacia mi investigación, que a la larga sí me dieron el reconocimiento que buscaba.
+
+La segunda es que nada de eso hace que lo malo deje de ser malo. Que yo haya sabido torear la lentitud no la vuelve virtud: sigue siendo un costo real que paga el país todos los días. Que yo haya resuelto mis herramientas por mi cuenta no arregla que, a nivel gerencial, el desarrollo técnico de la gente simplemente no es prioridad. Y no lo es por falta de apetito de los trabajadores: cuando di un curso interno de R, la recepción fue muchísimo más cálida de lo que esperábamos.
+
+No te vendo estos obstáculos como bendiciones disfrazadas. Te digo que son sorteables. Es distinto.
+
+## Lo feo
+
+Lo feo es lo que no se torea.
+
+### La cascada
+
+Jennifer Pahlka lo describe en *Recoding America* [@pahlka2023] mejor de lo que yo podría: en el gobierno, las decisiones fluyen en una sola dirección, de arriba hacia abajo. La información técnica no sube. Quien decide no quiere escuchar tu recomendación, y con frecuencia ni siquiera existe el canal para que llegue.
+
+En más de una ocasión pude anticipar que una decisión iba a salir mal. Lo dije. Nadie escuchó. Salió mal.
+
+Saberme mejor preparado que quienes tomaban las decisiones no me dio ninguna capacidad de influir en ellas —y sí me empujó a buscar otra cosa—. Si vas a ir, ve sabiendo que tener la razón no es, por sí solo, una fuente de poder.
+
+### El techo
+
+Cuando terminé la maestría me topé con el techo casi de inmediato.
+
+Se abrieron dos plazas y mostré interés por ambas. La primera la ocupó un doctor en arquitectura —nada que ver con lo que hacíamos en Incorporación y Recaudación—, cercano a la directora. La segunda la ocupó alguien que ya había tenido ese puesto durante muchos años, que había salido del Instituto y que regresó.
+
+Quiero ser justo: el segundo caso tiene una lógica defendible. La experiencia es un criterio legítimo, aunque la capacidad técnica fuera menor. El primero no tiene ninguna, salvo la cercanía.
+
+Este es el punto que le diría a mi yo de marzo de 2023: no porque tú tengas buena disposición para hacer amistades profesionales las vas a hacer. No todos comparten tus valores ni tu ímpetu de crecer. Y algunas personas se benefician del status quo y harán todo lo que esté en su poder —y podrán más que tú— para preservarlo, incluso en contra de los intereses del Instituto y de los asegurados. Tu preparación, que a ti te parece un aporte, a alguien que solo está cuidando su lugar le parece una amenaza.
+
+### El domingo del mitin
+
+Después del cambio de sexenio de 2024, la línea entre el servicio público y el quehacer político se borró.
+
+Cuando nos pidieron ir al mitin, me negué categóricamente y le expresé a mi superiora jerárquica mi rechazo enérgico a esa solicitud. Me dijo que estaba de acuerdo conmigo. Y me dijo que para ella no era opcional, porque necesitaba mucho ese trabajo.
+
+Esa frase es lo más feo que vi en el gobierno, y no la dijo un villano.
+
+La mayoría de mis compañeros corrió la misma suerte que ella. El sistema no necesita gente corrupta para hacer cosas indebidas; le basta con gente que no se puede dar el lujo de decir que no. Ahí está la asimetría entera: yo me pude negar porque tenía la maestría casi terminada, ahorros y ninguna dependencia de ese sueldo en particular. Mi negativa no fue superioridad moral. Fue posición material. Si no reconozco eso, la anécdota se vuelve autoelogio.
+
+Tuve represalias. Quedé marcado como alguien que no siempre va a hacer lo que se le pide. Sostengo que lo que uno debería querer en un puesto así es exactamente eso: alguien que siempre haga lo correcto, y no lo políticamente deseable. Para la nueva administración, eso era un pasivo. Fue parte de la razón por la que me fui.
+
+Aquí está el consejo que te voy a dar aunque suene solemne: **solo eres dueño de tu firma**. No firmes nada en lo que profesionalmente no creas o que no puedas sustentar. Usa tu trayectoria y tu altura profesional para defender lo que crees. Tú eres el técnico y tu obligación es defender la técnica; que el político le ponga después el sello político que quiera.
+
+Y una cosa más, que es la parte práctica del mismo consejo: decide de antemano qué no vas a firmar, y construye —en la medida en que puedas— las condiciones materiales que te permitan sostener esa decisión. Los principios sin colchón financiero son mucho más caros.
+
+## Por qué me fui
+
+Entré agnóstico. No sabía si quería construir una carrera en el servicio público o seguir el camino de la investigación académica, y la maestría que elegí me abría los dos.
+
+A la mitad de la maestría supe que tenía que intentar el doctorado, simplemente porque mi rendimiento estaba siendo mejor que nunca. Pero me fui antes de lo que tenía previsto. El cambio gerencial tensó todas las relaciones y todos los procesos de trabajo; las dinámicas se volvieron tóxicas. Aguanté hasta terminar la maestría y después me concentré en buscar algo fuera. Lo que encontré en el Banco Mundial estaba mucho más alineado con lo que quiero hacer: investigación.
+
+¿Volvería? Sí, a un puesto de investigación o con mucha más responsabilidad. Hay muchísimo trabajo por hacer y muchísimas cosas interesantes por investigar, y me encantaría seguir aportando a construir un mejor sistema de seguridad social. Pero con el nivel de responsabilidad que tuve, había muy poco que yo pudiera aportar, porque quienes tenían poder de verdad no me tomaban en serio.
+
+Aquí va el dato más honesto que tengo sobre el alcance de lo que se puede lograr desde abajo: presenté mi investigación sobre el Retiro Parcial por Desempleo a mis superiores en el IMSS y no cambió nada. Nada. Pero la investigación existe, la sigo compartiendo en espacios académicos, y ahora otras personas la pueden usar. Si vas a ir esperando cambiar el sistema en dos años, no vayas. Si vas a ir a producir cosas que sobrevivan a tu paso por ahí, entonces sí.
+
+## Entonces, ¿deberías ir?
+
+Sí. Pero no por las razones que suelen usarse para reclutar gente.
+
+Ve sabiendo que te vas a encontrar un mundo de resistencias. Ve sabiendo que la lentitud, el techo y la cascada son reales, y que ninguna dosis de talento te vuelve inmune a ellos. Ve, sobre todo, porque el trabajo de fondo puede ser tan interesante y tan motivante que hace que la mala experiencia valga la pena.
+
+Ve queriendo disfrutar y aprender del trabajo. Ese es el criterio.
+
+Y llévate tres cosas:
+
+**Ten una intención propia de crecimiento, en paralelo.** Para mí fue la maestría, y sin ella esos dos años y medio habrían valido muchísimo menos. Pero no tiene que ser una maestría. Puede ser un blog, un side-hustle, una banda. Lo que importa es que tengas algo tuyo que crezca aunque la institución no te haga crecer, porque hay mucho operando en tu contra.
+
+**Cultiva a tus aliados.** Especialmente a los que llevan años ahí y trabajan en Excel. Saben cosas que tú no sabes y que no vas a aprender de otro modo.
+
+**Decide de antemano qué no vas a firmar.** Y ojalá tengas las condiciones para sostenerlo.
+
+Si eso te suena bien, el país necesita que vayas. Y si te digo todo esto con este nivel de detalle es justamente porque quiero que vayas —pero sabiendo a qué.

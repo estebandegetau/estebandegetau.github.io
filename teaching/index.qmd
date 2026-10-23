@@ -1,9 +1,10 @@
 ---
 # title: "Teaching"
-page-layout: full
+# page-layout: full
 license: "CC BY-NC"
+tbl-colwidths: [70,30]
 ---
 
 {{< include classes.qmd >}}
 
-: {tbl-colwidths=[60,40]}
+<!-- : {tbl-colwidths=[60,40]} -->

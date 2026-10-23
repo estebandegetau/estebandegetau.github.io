@@ -7,9 +7,9 @@ d <- Sys.Date()
 
 |  |  |
 |:-----------------|:----------|
-| **Barcelona School of Economics**                      | [estebandegetau\@gmail.com](mailto:estebandegetau@gmail.com) |
+| **Barcelona School of Economics** | [estebandegetau\@gmail.com](mailto:estebandegetau@gmail.com) |
 | Ramón Trias Fargas, 25-27, 08005 | [www.estebandegetau.com](https://www.estebandegetau.com)     |
-| Barcelona, Catalonia, Spain  | Last updated: `r format(d, "%B, %Y")`  |
+| Barcelona, Catalonia, Spain  | `r format(d, "%B, %Y")`  |
 
 : {tbl-colwidths=[70,30]}
 
