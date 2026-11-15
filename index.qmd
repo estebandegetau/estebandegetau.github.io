@@ -20,21 +20,23 @@ about:
         - icon: google
           text: "Google Scholar"
           url: https://scholar.google.com/citations?hl=en&user=hOFZcfMAAAAJ&view_op=list_works&sortby=pubdate
-        - icon: twitter-x
-          text: Twitter
-          url: https://x.com/estebandegetau
+        # - icon: twitter-x
+        #   text: Twitter
+        #   url: https://x.com/estebandegetau
         - icon: spotify 
           text: Spotify
           url: https://open.spotify.com/user/estebandegetau?si=b3ecc16446d449eb
-        - icon: film
-          text: Letterboxd
-          url: https://letterboxd.com/estebandegetau/
-        - icon: flask  
-          text: "ORCID"
-          url: https://orcid.org/0009-0004-4095-8819
+        # - icon: film
+        #   text: Letterboxd
+        #   url: https://letterboxd.com/estebandegetau/
+        # - icon: flask  
+        #   text: "ORCID"
+        #   url: https://orcid.org/0009-0004-4095-8819
 
 
 image: "images/eds-2024.jpg"
+image-title: "Photography: Cecilia Durán"
+alt-text: "Photography: Cecilia Durán"
 comments: false
 # listing:
 #   id: blog
