@@ -20,13 +20,13 @@ d <- Sys.Date()
 
 |  |  |
 |:-------------------------------------------------|---------------------:|
-| PhD in Economics, Universitat Pompeu Fabra | 2028 -- 2032* |
-| Master of Research in Economics, Universitat Pompeu Fabra | 2027 -- 2028* |
-| Master Program In Economics (PhD Track), Barcelona School of Economics | 2026 -- 2027* |
-| Master in Applied Economics, ITAM, High Honors | 2023 -- 2025 |
-| BA in Economics, ITAM | 2016 -- 2021 | 
+| Ph.D. in Economics, Universitat Pompeu Fabra | 2031* |
+| M.Res. in Economics, Universitat Pompeu Fabra | 2028* |
+| M.A. in Economics, Barcelona School of Economics | 2027* |
+| M.A. in Applied Economics, Instituto Tecnológico Autónomo de México (ITAM), High Honors | 2025 |
+| B.A. in Economics, ITAM | 2021 | 
 
-
+: {tbl-colwidths=[90,10]}
 
 ::: {.content-visible when-format="html"}
 
