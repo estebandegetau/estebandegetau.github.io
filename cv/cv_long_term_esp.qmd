@@ -131,7 +131,7 @@ fecha <- paste0(meses[as.integer(format(d, "%m"))],
 
 |  |  |
 |:---------------|------------------------------------------------------:|
-| Premio de Investigación sobre Pensiones en México (Mención honorífica) | 2026 |
+| Premio de Investigación sobre Pensiones en México AMAFORE (Mención honorífica) | 2026 |
 | Premio a la Excelencia Académica *Pedro Aspe*, ITAM | 2026 |
 | Concurso de Ensayo para Licenciatura, COFECE (Mención honorífica), México | 2021 |
 
