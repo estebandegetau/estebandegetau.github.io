@@ -30,31 +30,7 @@ d <- Sys.Date()
 | B.A. in Economics, ITAM | 2021 | 
 
 : {tbl-colwidths=[90,10]}
-<!-- 
-|  |  |
-|:-------------------------------------------------|---------------------:|
-| Ph.D. in Economics, Universitat Pompeu Fabra | 2031* |
-| M.Res. in Economics, Universitat Pompeu Fabra | 2028* |
-| M.A. in Economics, Barcelona School of Economics | 2027* |
-| M.A. in Applied Economics, Instituto Tecnológico Autónomo de México (ITAM), High Honors | 2025 |
-| B.A. in Economics, ITAM | 2021 | 
 
-: {tbl-colwidths=[90,10]}
-
-::: {.content-visible when-format="html"}
-
-[\* Expected]{.aside}
-
-:::
-
-
-::: {.content-visible when-format="typst"}
-
-|  |   |
-|---|----:|
-|  | \* Expected |
-
-::: -->
 
 
 ## Working papers
