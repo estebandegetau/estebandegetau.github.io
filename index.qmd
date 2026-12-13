@@ -5,7 +5,7 @@ format:
     # # page-layout: full
     title-block-banner: false
 about:
-    template: solana
+    template: marquee
     # image-width: 20em
     links:
         - icon: envelope
@@ -34,9 +34,8 @@ about:
         #   url: https://orcid.org/0009-0004-4095-8819
 
 
-image: "images/eds-2024.jpg"
-image-title: "Photography: Cecilia Durán"
-alt-text: "Photography: Cecilia Durán"
+image: "images/eds-2026.jpg"
+image-title: "Photography: Pablo Degetau"
 comments: false
 # listing:
 #   id: blog
