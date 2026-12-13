@@ -22,6 +22,8 @@ or convention that isn't listed yet.
 | Recognitions | Reconocimientos |
 | Languages & technical skills | Idiomas y habilidades técnicas |
 | Certifications | Certificados |
+| Other education (replaced "Certifications") | Otra formación |
+| Current position | Puesto actual |
 | Contact | Contacto |
 
 Note: the Spanish rendering doesn't always mirror English parenthetical
@@ -52,6 +54,9 @@ port.
 | Master of Research in Economics | Máster en Investigación en Economía (MRes) |
 | Master in Applied Economics | Maestría en Economía Aplicada |
 | BA in Economics | Licenciatura en Economía |
+| Ph.D. Student in Economics, joint program with Barcelona School of Economics | Estudiante de Doctorado en Economía, programa conjunto con Barcelona School of Economics |
+| Since Sept. 2026 | Desde sept. 2026 |
+| Barcelona, Spain (short form) | Barcelona, España |
 
 Proper nouns (institution names, place names beyond the "Mexico City" case
 above, people's names), and tool/software names (R, Python, Stata, SQL, SAS,

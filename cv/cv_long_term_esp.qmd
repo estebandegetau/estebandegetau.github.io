@@ -20,9 +20,23 @@ fecha <- paste0(meses[as.integer(format(d, "%m"))],
 
 
 
+## Puesto actual
+
+|  |  |
+|:-------------------------------------------------|---------------------:|
+| **Universitat Pompeu Fabra** | **Barcelona, España** |
+| Estudiante de Doctorado en Economía, programa conjunto con Barcelona School of Economics  | Desde sept. 2026 |
+
 
 ## Formación académica
 
+|  |  |
+|:-------------------------------------------------|---------------------:|
+| Maestría en Economía Aplicada, Instituto Tecnológico Autónomo de México (ITAM), Mención Honorífica | 2025 |
+| Licenciatura en Economía, ITAM | 2021 |
+
+: {tbl-colwidths=[90,10]}
+<!-- 
 |  |  |
 |:-------------------------------------------------|---------------------:|
 | Doctorado en Economía, Universitat Pompeu Fabra | 2031* |
@@ -46,7 +60,7 @@ fecha <- paste0(meses[as.integer(format(d, "%m"))],
 |---|----:|
 |  | \* Previsto |
 
-:::
+::: -->
 
 
 ## Documentos de trabajo
@@ -85,19 +99,19 @@ fecha <- paste0(meses[as.integer(format(d, "%m"))],
 |  |  |
 |:-------------------------------------------------|---------------------:|
 | **Banco Mundial** | **Ciudad de México, México** |
-| **Consultor de Corto Plazo** -- Macroeconomía y Crecimiento, Grupo de Investigación para el Desarrollo. Con Agustín Samano | 2025 -- 2026 |
+| Consultor de Corto Plazo -- Macroeconomía y Crecimiento, Grupo de Investigación para el Desarrollo. Con Agustín Samano | 2025 -- 2026 |
 
 |  |  |
 |--------------------------------------------------|---------------------:|
 | **ITAM** | **Ciudad de México, México**  |
-| **Asistente de Investigación** -- Centro de Investigación Económica (CIE). Con Joyce Sadka y Enrique Seira | 2022 -- 2023 |
+| Asistente de Investigación -- Centro de Investigación Económica (CIE). Con Joyce Sadka y Enrique Seira | 2022 -- 2023 |
 
 ### Servicio público
 
 |                                                 |             |
 |-------------------------------------------------|------------:|
 | **Instituto Mexicano del Seguro Social (IMSS)** |  **Ciudad de México, México** |
-| **Subjefe de División de Planeación de Política Fiscal** -- Dirección de Incorporación y Recaudación             | 2023 -- 2025 |
+| Subjefe de División de Planeación de Política Fiscal -- Dirección de Incorporación y Recaudación             | 2023 -- 2025 |
 
 ### Docencia
 
@@ -141,14 +155,14 @@ fecha <- paste0(meses[as.integer(format(d, "%m"))],
 
 |                                                     |
 |:-----------------------------------------------------|
-| **Técnico**: Claude Code, R, Python, Stata, SQL, SAS, Quarto, Git, GitHub, Power BI, LaTeX. |
+| **Técnico**: Claude Code, R, Python, Stata, SQL, SAS, Quarto, Git, Power BI, LaTeX. |
 |   **Idioma**: Español (Nativo), Inglés (Fluido). |
 
 : {tbl-colwidths="\[100\]"}
 
 
 
-## Certificados
+## Otra formación
 
 |  |  |
 |:---------------|------------------------------------------------------:|
